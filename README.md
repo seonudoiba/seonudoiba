@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abiodunstarr.online"><img src="https://img.shields.io/badge/Portfolio-abiodunstarr.online-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://abiostarr.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abiodunstarr.online-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abiostarr"><img src="https://img.shields.io/badge/LinkedIn-abiostarr-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:biodunrahman1@gmail.com"><img src="https://img.shields.io/badge/Email-biodunrahman1@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://twitter.com/Aigbehinadun"><img src="https://img.shields.io/badge/X-@Aigbehinadun-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
