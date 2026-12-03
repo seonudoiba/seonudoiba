@@ -59,7 +59,6 @@ Spring Boot backend with 30+ tables, commission and subscription billing, and St
 | Project | What it does | Stack |
 |---|---|---|
 | **Gentflo** | AI agent that generates and publishes sales funnels to Ycode over MCP. Retry-safe Horizon jobs, LLM output checked against the database, ~90% less manual build time | Laravel · Horizon · Redis · OpenAI · Claude · MCP |
-| **Galileosky telemetry server** | TCP ingestion for unmanned fuel stations: binary frames, CRC16 validation, Redis-buffered batched writes | Node.js · TCP · MySQL · Redis |
 | **Marine.ng** | Maritime marketplace: one Laravel API for React web and React Native, PostGIS location search, WebSocket chat | Laravel · PostGIS · React Native |
 | **ClientFocus** | Multi-tenant SaaS with roles enforced in Firestore rules, Stripe Connect split payments and Gemini summaries | Next.js · Firestore · Stripe · Genkit |
 | **Moniwave** | Multi-tenant finance ERP serving 50+ businesses, with tenant-scoped queries and payment failover | Laravel · MySQL · Stripe · Paystack |
