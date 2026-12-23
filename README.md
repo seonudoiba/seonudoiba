@@ -18,8 +18,9 @@
 ### About me
 
 - 🏫 **Now:** lead engineer on **[EduSYS](https://edusys.ng)** for HyperCom, a multi-school SaaS platform for Nigerian schools
-- 🤖 **Also now:** building the agent orchestrator for **Gentflo**, an AI sales agent, and the station management system for **Rekaz Petroleum**
+- 🤖 **Also now:** building the station management system for **Rekaz Petroleum**; earlier in 2026 I built the agent orchestrator for **Gentflo**, an AI sales agent
 - 🔧 **On the side:** **[ForgeFlow](https://github.com/seonudoiba/forgeflow)**, a durable workflow engine in Elixir/OTP and PostgreSQL
+- 🧪 Contributor to the [Exercism Elixir track](https://github.com/exercism/elixir)
 - 📍 Lagos, Nigeria · 5+ years · B.Sc. Computer Science, FUNAAB
 - 💬 I write about AI developer tooling and agentic coding at [abiodunstarr.online/blog](https://abiodunstarr.online/blog)
 
@@ -123,11 +124,6 @@ Spring Boot backend with 30+ tables, commission and subscription billing, and St
     </picture>
   </a>
 </div> -->
-<p align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seonudoiba&layout=compact&theme=tokyonight&hide_border=true" height="160px"/>
-</p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=seonudoiba&theme=tokyonight&hide_border=true" height="160px"/>
 </p>
