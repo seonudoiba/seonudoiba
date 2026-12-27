@@ -1,7 +1,7 @@
 <h1 align="center">Abiodun Igbehinadun</h1>
 
 <p align="center">
-  <b>Full-Stack Engineer</b> · Laravel · Node.js · React · TypeScript · Elixir<br>
+  <b>Backend &amp; Full-Stack Engineer</b> · Laravel · Node.js · TypeScript · Elixir · React<br>
   I build multi-tenant SaaS, payment systems, IoT pipelines and AI agents that hold up in production.
 </p>
 
@@ -77,7 +77,7 @@ Spring Boot backend with 30+ tables, commission and subscription billing, and St
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white)
 ![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=flat&logo=phoenixframework&logoColor=white)
-![Java](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
 **Frontend and mobile**<br>
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -116,14 +116,6 @@ Spring Boot backend with 30+ tables, commission and subscription billing, and St
   <img height="165" src="https://github-readme-stats-three-eta-77.vercel.app/api/top-langs/?username=seonudoiba&layout=compact&hide_border=true&langs_count=8&theme=github_dark&card_width=320" alt="Top languages" />
 </p>
 
-<!-- <div align="center">
-  <a href="https://commit-history.com/seonudoiba">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/seonudoiba?theme=dark" />
-      <img alt="Abiodun's commit history" src="https://commit-history.com/embed/seonudoiba" />
-    </picture>
-  </a>
-</div> -->
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=seonudoiba&theme=tokyonight&hide_border=true" height="160px"/>
 </p>
